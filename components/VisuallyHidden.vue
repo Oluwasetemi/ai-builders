@@ -1,21 +1,3 @@
-<template>
-  <span :class="[
-    'sr-only',
-    'absolute',
-    'w-px',
-    'h-px',
-    'p-0',
-    '-m-px',
-    'overflow-hidden',
-    'whitespace-nowrap',
-    'border-0',
-    'clip-path-rect(0,0,0,0)',
-    'clip-path-inset(50%)'
-  ]" v-bind="$attrs">
-    <slot />
-  </span>
-</template>
-
 <script setup lang="ts">
 interface VisuallyHiddenProps {
   /**
@@ -34,6 +16,25 @@ defineOptions({
   inheritAttrs: false
 })
 </script>
+
+<template>
+  <span :class="[
+    'sr-only',
+    'absolute',
+    'w-px',
+    'h-px',
+    'p-0',
+    '-m-px',
+    'overflow-hidden',
+    'whitespace-nowrap',
+    'border-0',
+    'clip-path-rect(0,0,0,0)',
+    'clip-path-inset(50%)'
+  ]" v-bind="$attrs">
+    <slot />
+  </span>
+</template>
+
 
 <style scoped>
 /* Additional CSS for better browser support */

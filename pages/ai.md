@@ -1406,6 +1406,7 @@ Specify exact requirements: technologies, patterns, length, format
 ---
 layout: two-cols
 hideInToc: true
+class: text-sm
 ---
 
 # Real-World Example
@@ -1436,9 +1437,9 @@ hideInToc: true
 
 ::right::
 
-<div v-click class="mt-8">
+<div v-click="10" class="mt-8">
 
-```typescript {all|1-3|5-12|14-20}
+```ts {*|1-3|5-12|14-20|*}
 // AI-generated starting point
 import Stripe from 'stripe';
 const stripe = new Stripe(process.env.STRIPE_KEY);
@@ -1469,6 +1470,7 @@ async function createCheckout(
 
 ---
 hideInToc: true
+class: text-sm
 ---
 
 # Testing AI-Generated Code
@@ -1505,7 +1507,7 @@ hideInToc: true
 
 ## Example Test Cases
 
-```typescript
+```ts
 describe('AI Generated Function', () => {
   it('handles valid input', () => {
     // Test happy path
@@ -1694,6 +1696,7 @@ hideInToc: true
 ## Learning Materials
 
 - [Lee Robinson on AI](https://leerob.com/ai)
+- [LLM Course by Maxime Labonne](https://github.com/mlabonne/llm-course)
 - OpenAI Documentation
 - Anthropic Claude Guides
 - GitHub Copilot Best Practices

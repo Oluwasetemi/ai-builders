@@ -1,3 +1,28 @@
+<script setup lang="ts">
+import { computed, PropType } from 'vue'
+
+const props = defineProps({
+  type: {
+    type: String as PropType<'tip' | 'info' | 'success' | 'danger'>,
+    default: 'info',
+    validator: (value) =>
+      ['tip', 'info', 'success', 'danger'].includes(value as string),
+  },
+  fullWidth: {
+    type: Boolean,
+    default: false,
+  },
+})
+
+const capitalizedType = computed(() => {
+  return props.type.charAt(0).toUpperCase() + props.type.slice(1)
+})
+
+const role = computed(() => {
+  return props.type === 'danger' ? 'alert' : 'status'
+})
+</script>
+
 <template>
   <aside
     class="tip pl-3 b-l-5 b-l-type"
@@ -33,30 +58,6 @@
   </aside>
 </template>
 
-<script setup lang="ts">
-import { computed, PropType } from 'vue'
-
-const props = defineProps({
-  type: {
-    type: String as PropType<'tip' | 'info' | 'success' | 'danger'>,
-    default: 'info',
-    validator: (value) =>
-      ['tip', 'info', 'success', 'danger'].includes(value as string),
-  },
-  fullWidth: {
-    type: Boolean,
-    default: false,
-  },
-})
-
-const capitalizedType = computed(() => {
-  return props.type.charAt(0).toUpperCase() + props.type.slice(1)
-})
-
-const role = computed(() => {
-  return props.type === 'danger' ? 'alert' : 'status'
-})
-</script>
 
 <style scoped>
 .tip {
