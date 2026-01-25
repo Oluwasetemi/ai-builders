@@ -1,0 +1,30 @@
+{
+  "name": "ai-builders",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.11.3",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "vue": "^3.5.27"
+  },
+  "devDependencies": {
+    "@babel/standalone": "^7.28.6",
+    "@iconify-json/logos": "^1.2.10",
+    "@iconify-json/mdi": "^1.2.3",
+    "@slidev/types": "^52.11.3",
+    "@vue/compiler-sfc": "^3.5.27",
+    "cross-env": "^10.1.0",
+    "markdown-it-magic-link": "^0.1.4",
+    "nodemon": "^3.1.11",
+    "playwright-chromium": "^1.58.0",
+    "prettier": "^3.8.1"
+  }
+}
