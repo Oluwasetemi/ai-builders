@@ -338,7 +338,7 @@ Validating functionality and catching bugs
 
 <div class="grid grid-cols-3 gap-3">
 
-<div class="p-3 bg-blue-50 dark:bg-blue-900 rounded">
+<div class="px-3 py-1  bg-blue-50 dark:bg-blue-900 rounded">
 
 **Unit Tests**
 
@@ -354,7 +354,7 @@ Test individual functions
 
 </div>
 
-<div class="p-3 bg-green-50 dark:bg-green-900 rounded">
+<div class="px-3 py-1  bg-green-50 dark:bg-green-900 rounded">
 
 **Integration Tests**
 
@@ -370,7 +370,7 @@ Test component interactions
 
 </div>
 
-<div class="p-3 bg-purple-50 dark:bg-purple-900 rounded">
+<div class="px-3 py-1  bg-purple-50 dark:bg-purple-900 rounded">
 
 **E2E Tests**
 
@@ -390,7 +390,7 @@ Test complete workflows
 
 <div class="p-3 bg-orange-50 dark:bg-orange-900 rounded">
 
-## Testing Pyramid
+Testing Pyramid
 
 **70% Unit Tests** - Fast, isolated, many
 **20% Integration Tests** - Medium speed, component interactions
@@ -407,6 +407,12 @@ Test complete workflows
 </div>
 
 </v-clicks>
+
+<style>
+p {
+  --uno: text-sm m-1 p-1;
+}
+</style>
 
 ---
 hideInToc: true
@@ -488,7 +494,7 @@ Standards for maintainable code
 
 <v-clicks>
 
-<div class="grid grid-cols-2 gap-4">
+<div class="grid grid-cols-3 gap-2">
 
 <div class="space-y-3">
 
@@ -509,16 +515,6 @@ Standards for maintainable code
 - API documentation
 - Code comments (why, not what)
 - Architecture diagrams
-
-</div>
-
-<div class="p-3 bg-purple-50 dark:bg-purple-900 rounded">
-
-**Version Control**
-- Meaningful commit messages
-- Feature branches
-- Pull request templates
-- Protected main branch
 
 </div>
 
@@ -546,6 +542,10 @@ Standards for maintainable code
 
 </div>
 
+
+</div>
+<div class="space-y-3">
+
 <div class="p-3 bg-indigo-50 dark:bg-indigo-900 rounded">
 
 **Performance**
@@ -556,11 +556,28 @@ Standards for maintainable code
 
 </div>
 
+<div class="p-3 bg-purple-50 dark:bg-purple-900 rounded">
+
+**Version Control**
+- Meaningful commit messages
+- Feature branches
+- Pull request templates
+- Protected main branch
+
+</div>
+
+
 </div>
 
 </div>
 
 </v-clicks>
+
+<style>
+p {
+  --uno: text-sm m-1 p-1;
+}
+</style>
 
 ---
 layout: center
