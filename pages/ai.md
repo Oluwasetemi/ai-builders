@@ -486,6 +486,106 @@ Understanding what AI can and cannot do
 </v-clicks>
 
 ---
+hideInToc: true
+class: text-sm
+---
+
+# Extending AI Capabilities
+
+How AI systems interact with external tools and data
+
+
+<div class="grid grid-cols-2 gap-4">
+
+<v-clicks>
+
+<div class="p-3 bg-blue-50 dark:bg-blue-900 rounded">
+
+**Tool Calling (Function Calling)**
+
+AI can invoke external functions and APIs to perform actions beyond text generation.
+
+**Examples:**
+- Search databases
+- Fetch real-time data
+- Execute code
+- Make API calls
+- Read/write files
+
+**Use Case:** "Get current weather for Lagos" → AI calls weather API
+
+</div>
+
+<div class="p-3 bg-green-50 dark:bg-green-900 rounded">
+
+**Skills**
+
+Reusable AI capabilities packaged as executable modules. Skills extend AI functionality for specific tasks.
+
+**Examples:**
+- Code review workflows
+- Git commit generation
+- Documentation creation
+- Testing automation
+
+**Format:** Often defined in `.skill` files with prompts and instructions
+
+</div>
+
+</v-clicks>
+
+</div>
+
+
+---
+hideInToc: true
+---
+
+# Extending AI Capabilities
+
+How AI systems interact with external tools and data
+
+
+<div class="grid grid-cols-2 gap-4">
+<v-clicks>
+
+<div class="p-3 bg-purple-50 dark:bg-purple-900 rounded">
+
+**MCP (Model Context Protocol)**
+
+Open standard for connecting AI systems to external data sources and tools. Enables AI to access:
+- Databases
+- File systems
+- APIs
+- Cloud services
+- Custom integrations
+
+**Benefit:** Standardized way to give AI access to your data and tools
+
+</div>
+
+<div class="p-3 bg-orange-50 dark:bg-orange-900 rounded">
+
+**Context Management**
+
+Providing relevant information to AI for better responses.
+
+**Types:**
+- **Conversation context:** Previous messages
+- **Codebase context:** Relevant files and code
+- **Domain context:** Project-specific knowledge
+- **External context:** Documentation, APIs
+
+**Key:** More relevant context = better AI output
+
+</div>
+
+</v-clicks>
+
+</div>
+
+
+---
 layout: center
 class: text-center
 hideInToc: true
@@ -878,6 +978,7 @@ Always ask: **Would I ship this to production?** If not, iterate until the answe
 
 ---
 hideInToc: true
+class: text-sm
 ---
 
 # Identifying Bias in AI Outputs
@@ -886,7 +987,7 @@ hideInToc: true
 
 <div class="space-y-4">
 
-<div class="p-4 bg-orange-50 dark:bg-orange-900 rounded">
+<div class="px-2 py-3 bg-orange-50 dark:bg-orange-900 rounded">
 
 **Representation Bias**
 - Does the output assume a particular demographic?
@@ -894,7 +995,7 @@ hideInToc: true
 
 </div>
 
-<div class="p-4 bg-orange-50 dark:bg-orange-900 rounded">
+<div class="px-2 py-3 bg-orange-50 dark:bg-orange-900 rounded">
 
 **Cultural Bias**
 - Are cultural assumptions made?
@@ -902,7 +1003,7 @@ hideInToc: true
 
 </div>
 
-<div class="p-4 bg-orange-50 dark:bg-orange-900 rounded">
+<div class="px-2 py-3 bg-orange-50 dark:bg-orange-900 rounded">
 
 **Technical Bias**
 - Does it assume specific tech stacks or tools?
@@ -910,7 +1011,7 @@ hideInToc: true
 
 </div>
 
-<div class="p-4 bg-green-50 dark:bg-green-900 rounded">
+<div class="px-2 py-3 bg-green-50 dark:bg-green-900 rounded">
 
 **Mitigation:** Actively review outputs through an equity lens. Request diverse perspectives in your prompts.
 
@@ -968,6 +1069,7 @@ hideInToc: true
 
 ---
 hideInToc: true
+class: text-sm
 ---
 
 # AI in Creative Problem Solving
@@ -976,28 +1078,28 @@ hideInToc: true
 
 <div class="space-y-6">
 
-<div class="p-6 bg-blue-50 dark:bg-blue-900 rounded-lg">
+<div class="px-2 py-3 bg-blue-50 dark:bg-blue-900 rounded-lg">
 
 ## Brainstorming
 Use AI to generate multiple solution approaches, then evaluate which fits your needs best
 
 </div>
 
-<div class="p-6 bg-green-50 dark:bg-green-900 rounded-lg">
+<div class="px-2 py-3 bg-green-50 dark:bg-green-900 rounded-lg">
 
 ## Architecture Design
 Discuss trade-offs and get suggestions for system design - but make final decisions yourself
 
 </div>
 
-<div class="p-6 bg-purple-50 dark:bg-purple-900 rounded-lg">
+<div class="px-2 py-3 bg-purple-50 dark:bg-purple-900 rounded-lg">
 
 ## Learning New Technologies
 Ask for explanations, examples, and best practices - accelerate your learning curve
 
 </div>
 
-<div class="p-6 bg-yellow-50 dark:bg-yellow-900 rounded-lg">
+<div class="px-2 py-3 bg-yellow-50 dark:bg-yellow-900 rounded-lg">
 
 ## Remember
 AI is a tool to augment your creativity, not replace it. The best solutions combine AI capabilities with human insight.
@@ -1007,6 +1109,15 @@ AI is a tool to augment your creativity, not replace it. The best solutions comb
 </div>
 
 </v-clicks>
+
+<style>
+h2 {
+  --uno: text-lg;
+}
+p {
+  --uno: m-1 p-1;
+}
+</style>
 
 ---
 hideInToc: true
@@ -1019,7 +1130,7 @@ hideInToc: true
 
 ## Daily Development Flow
 
-```mermaid {scale: 0.5}
+```mermaid {scale: 0.4}
 graph TD
     A[Plan Feature] --> B[Draft with AI]
     B --> C[Review & Refine]
@@ -1538,35 +1649,86 @@ hideInToc: true
 
 # AI Tool Ecosystem
 
-<div class="grid grid-cols-3 gap-4">
+<div class="grid grid-cols-4 gap-3 text-sm">
 
-<div v-click class="p-4 border-2 rounded">
+<div v-click class="p-2 border-2 rounded">
+
+### IDEs & Editors
+- [Cursor](https://cursor.sh)
+- [Windsurf](https://codeium.com/windsurf)
+- [Zed](https://zed.dev)
+- [Orchids](https://orchids.ai)
+- [Google Antigravity](https://cloud.google.com/products/gemini/code-assist)
+
+</div>
+
+<div v-click class="p-2 border-2 rounded">
+
+### Browser-Based
+- [Bolt.new](https://bolt.new)
+- [Lovable](https://lovable.dev)
+- [v0 by Vercel](https://v0.dev)
+- [Replit](https://replit.com)
+- [Firebase Studio](https://firebase.google.com/docs/data-connect/studio)
+
+</div>
+
+<div v-click class="p-2 border-2 rounded">
+
+### Terminal Tools
+- [Claude Code](https://www.anthropic.com/claude)
+- [aider](https://aider.chat)
+- [Warp](https://www.warp.dev)
+- [GitHub Copilot CLI](https://githubnext.com/projects/copilot-cli)
+- [Codename Goose](https://github.com/square/goose)
+
+</div>
+
+<div v-click class="p-2 border-2 rounded">
 
 ### Code Assistants
-- GitHub Copilot
-- Amazon CodeWhisperer
-- Tabnine
-- Codeium
+- [GitHub Copilot](https://github.com/features/copilot)
+- [Amazon Q Developer](https://aws.amazon.com/q/developer)
+- [Augment Code](https://www.augmentcode.com)
+- [Continue](https://continue.dev)
+- [Cline/Roo Code](https://github.com/cline/cline)
 
 </div>
 
-<div v-click class="p-4 border-2 rounded">
+<div v-click class="p-2 border-2 rounded">
 
 ### Chat Interfaces
-- ChatGPT
-- Claude
-- Gemini
-- Perplexity
+- [ChatGPT](https://chat.openai.com)
+- [Claude](https://claude.ai)
+- [Gemini](https://gemini.google.com)
+- [Perplexity](https://www.perplexity.ai)
 
 </div>
 
-<div v-click class="p-4 border-2 rounded">
+<div v-click class="p-2 border-2 rounded">
 
-### Specialized Tools
-- Cursor (IDE)
-- v0 (UI generation)
-- Vercel AI SDK
-- LangChain
+### Mobile Apps
+- [VibeCode](https://vibecode.app)
+- [Rork](https://rork.ai)
+
+</div>
+
+<div v-click class="p-2 border-2 rounded">
+
+### Specialized
+- [Napkins.dev](https://napkins.dev) (screenshot to code)
+- [Superdesign.dev](https://superdesign.dev) (design agent)
+- [CodeGuide](https://codeguide.dev) (documentation)
+
+</div>
+
+<div v-click class="p-2 border-2 rounded">
+
+### Local & Open Source
+- [Dyad](https://github.com/dyad-ai/dyad)
+- [MyCoder.ai](https://mycoder.ai)
+- [opencode](https://github.com/opencodeai/opencode)
+- [avante.nvim](https://github.com/yetone/avante.nvim)
 
 </div>
 
@@ -1574,18 +1736,24 @@ hideInToc: true
 
 <v-click>
 
-<div class="mt-8 p-6 bg-gray-100 dark:bg-gray-800 rounded-lg">
+<div class="text-sm mt-2 p-2 bg-gray-100 dark:bg-gray-800 rounded-lg">
 
 **Choose tools based on:**
-- Your workflow needs
-- Team collaboration requirements
-- Security & privacy policies
-- Cost considerations
-- Integration capabilities
+
+- Your workflow needs, Security & privacy policies
+- Cost considerations, Integration capabilities
+
+**Resources:** [Comprehensive Vibe Coding Tools Directory](https://awesomeclaude.ai/vibe-coding-tools)
 
 </div>
 
 </v-click>
+
+<style>
+p,b {
+  --uno: m-1 p-1 text-sm;
+}
+</style>
 
 ---
 hideInToc: true
@@ -1697,37 +1865,37 @@ hideInToc: true
 
 - [Lee Robinson on AI](https://leerob.com/ai)
 - [LLM Course by Maxime Labonne](https://github.com/mlabonne/llm-course)
-- OpenAI Documentation
-- Anthropic Claude Guides
-- GitHub Copilot Best Practices
-- Prompt Engineering Guide
+- [OpenAI Documentation](https://platform.openai.com/docs)
+- [Anthropic Claude Guides](https://docs.anthropic.com)
+- [GitHub Copilot Best Practices](https://docs.github.com/en/copilot)
+- [Prompt Engineering Guide](https://www.promptingguide.ai/)
 
 ## Industry Tools
 
-- GitHub Copilot
-- Cursor IDE
-- ChatGPT/Claude
-- Vercel AI SDK
-- LangChain Framework
+- [GitHub Copilot](https://github.com/features/copilot)
+- [Cursor IDE](https://cursor.sh)
+- [ChatGPT](https://chat.openai.com) / [Claude](https://claude.ai)
+- [Vercel AI SDK](https://sdk.vercel.ai)
+- [LangChain Framework](https://www.langchain.com)
 
 </div>
 <div>
 
 ## Best Practice Guides
 
-- OWASP AI Security
-- Google's AI Principles
-- Microsoft Responsible AI
-- IEEE Ethics Guidelines
-- ACM Code of Ethics
+- [OWASP AI Security](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+- [Google's AI Principles](https://ai.google/responsibility/principles/)
+- [Microsoft Responsible AI](https://www.microsoft.com/en-us/ai/responsible-ai)
+- [IEEE Ethics Guidelines](https://standards.ieee.org/industry-connections/ec/autonomous-systems/)
+- [ACM Code of Ethics](https://www.acm.org/code-of-ethics)
 
 ## Community Resources
 
-- AI Engineering Forums
-- Developer Blogs
-- Conference Talks
-- Open Source Projects
-- Research Papers
+- [r/LocalLLaMA](https://reddit.com/r/LocalLLaMA)
+- [Hugging Face Community](https://huggingface.co/community)
+- [AI Engineering Summit](https://www.ai.engineer/)
+- [Awesome LLM Projects](https://github.com/Hannibal046/Awesome-LLM)
+- [ArXiv AI Papers](https://arxiv.org/list/cs.AI/recent)
 
 </div>
 </div>

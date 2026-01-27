@@ -65,7 +65,7 @@ layout: center
   <span>AI</span>
   <sup v-click>how, tokens, probabilty, training</sup>
 </div>
-<div mt1 forward:delay-300 v-click>Building Blocks 🧱</div>
+<div mt1 forward:delay-300 v-click>AI Build Blocks 🧱</div>
 </h1>
 
 ---
@@ -83,7 +83,7 @@ layout: center
   <span>Owner Mindset</span>
   <sup v-click>how, tokens, probabilty, training</sup>
 </div>
-<div mt1 forward:delay-300 v-click>Building Blocks 🧱</div>
+<div mt1 forward:delay-300 v-click>Product Building Blocks 🧱</div>
 </h1>
 
 ---
@@ -101,7 +101,7 @@ layout: center
   <span>Of The Product</span>
   <sup v-click>frontend, backend, devOps, qa</sup>
 </div>
-<div mt1 forward:delay-300 v-click>The Blocks 🧱</div>
+<div mt1 forward:delay-300 v-click>Technology Blocks 🧱</div>
 </h1>
 
 ---
@@ -178,6 +178,24 @@ layout: center
 
 ---
 src: ./pages/debugging.md
+---
+
+---
+name: Agents
+layout: center
+---
+
+<h1 flex="~ col">
+<div text-2xl origin-top-left transition duration-500 :class="$clicks <= 2 ? 'scale-150' : 'op50'">
+  <span v-click>AI </span>
+  <span>Agents</span>
+  <sup v-click></sup>
+</div>
+<div mt1 forward:delay-300 v-click>workflows and assistants</div>
+</h1>
+
+---
+src: ./pages/agent.md
 ---
 
 ---
